@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>VietShoe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span id="closeLogin">&times;</span>
+    <h2>Đăng nhập</h2>
+    
+    <input type="text" id="username" placeholder="Tên đăng nhập">
+    <input type="password" id="password" placeholder="Mật khẩu">
+    
+    <button onclick="login()">Đăng nhập</button>
+    <p id="loginError"></p>
+  </div>
+</div>
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>VietShoe</h1>
+    <p>Nâng niu bàn chân Việt</p>
+  </div>
+
+  <nav class="nav">
+    <a href="#">Trang chủ</a>
+    <a href="#">Nữ</a>
+    <a href="#">Nam</a>
+    <a href="#">Phụ kiện</a>
+    <a href="#">Nhãn hiệu</a>
+    <a href="#">Chia sẻ</a>
+  </nav>
+
+  <div class="actions">
+    <input type="text" placeholder="Tìm kiếm">
+    <span>🛒</span>
+    <span>👤</span>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Từ khóa</h3>
+    <div class="tags">
+      <span>Công sở</span>
+      <span>Trẻ em</span>
+      <span>Thể thao</span>
+    </div>
+
+    <h3>Đối tượng</h3>
+    <label><input type="checkbox" checked> Người lớn</label>
+    <label><input type="checkbox" checked> Bé gái</label>
+    <label><input type="checkbox" checked> Bé trai</label>
+
+    <h3>Giá</h3>
+    <input type="range" min="0" max="3000000">
+
+    <h3>Màu sắc</h3>
+    <select>
+      <option>Đen</option>
+      <option>Trắng</option>
+    </select>
+
+    <h3>Kích cỡ</h3>
+    <label><input type="checkbox"> 39-42</label>
+    <label><input type="checkbox"> 43-46</label>
+    <label><input type="checkbox"> 47-49</label>
+  </aside>
+
+  <!-- Products -->
+  <section class="products">
+
+    <div class="sort">
+      <button class="active">Mới nhất</button>
+      <button>Giá cao → thấp</button>
+      <button>Giá thấp → cao</button>
+      <button>Đánh giá</button>
+    </div>
+
+    <div class="grid" id="productList"></div>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
